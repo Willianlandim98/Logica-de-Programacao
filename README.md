@@ -1,0 +1,2 @@
+# Iniciando os estudos com Lógica de Programação
+a lógica de programação não é apenas um passo inicial, mas a ferramenta principal que te capacita a pensar como um computador, construir soluções do zero e se tornar um profissional de tecnologia completo e confiante.
